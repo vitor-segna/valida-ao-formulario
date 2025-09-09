@@ -1,0 +1,40 @@
+body{
+    background-color: #45a8ff;
+}
+form {
+    background-color: #bceeff;
+    padding: 30px;
+    border-radius: 50px;
+    margin: auto;
+    display: block;
+    width: fit-content;
+    max-width: 1000px;
+}
+h1{
+    color: #470172;
+    text-align: center;
+    font-family: monospace;
+     text-shadow: 5px 5.5px 6px  #6c3db8;
+}
+h2{
+    color: #470172;
+    text-align: center;
+    font-family: monospace;
+     text-shadow: 5px 5.5px 6px  #6c3db8;
+}
+.ii{
+    color: #4c0479;  
+    text-align: center;
+    font-size: 22px;
+    font-family: monospace;
+    
+}
+.io{
+    border-radius: 100px;
+    height: 50px;
+    width: 150px;
+    background-color: #6277ef;
+    color: #470172;
+    font-family: monospace;
+    cursor: pointer;
+}
