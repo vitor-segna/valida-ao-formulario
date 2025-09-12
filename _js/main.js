@@ -1,18 +1,33 @@
-function validar() {
-    const cpfRegex = /^\d{3}\.\d{3}\.\d{3}\-\d{2}$/;
-    const nomeRegex = /^[a-zA-z\s]+$/;
+function validarFormulario(){
+    const nomeRegex = /^[a-zA-Z\s]+$/;
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const idadeRegex = /^\d+$/;
+    const celularRegex = /^\d{10,}$/;
 
-
-    const cpf = document.getElementById("cpf").value;
     const nome = document.getElementById("nome").value;
+    const email = document.getElementById("email").value; 
+    const idade = document.getElementById("idade").value;
+    const celular = document.getElementById("celular").value;
 
-    if (!cpfRegex.test(cpf)) {
-        alert("CPF inválido. Use apenas números.");
-        return false;
+    if(!nome.match(nomeRegex)){
+    alert("Nome inválido, Use apenas letras e espaços.");
+    return false;    
     }
-    if (!nomeRegex.test(nome)) {
-        alert("Nome inválido.Insira um nome válido.");
-        return false;
+
+    if(!email.match(emailRegex)){
+    alert("E-mail inválido, Insira um e-mail válido.");
+    return false;    
     }
-    return true;
-} 
+
+
+  if(!idade.match(idadeRegex)){
+    alert("Idade inválida, insira o tanto de números correto.");
+    return false; 
+  }
+  
+  if(!celular.match(celularRegex)){
+    alert("Celular inválido, insira o correto.");
+    return false;
+  }
+ 
+}
